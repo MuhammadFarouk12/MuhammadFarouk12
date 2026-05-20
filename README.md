@@ -8,10 +8,12 @@
 ---
 > I stand with Palestine 🇵🇸
 ---
-> I use Arch BTW
+> I use Debian BTW
+---
+> VIM is the best text editor
 ---
 #### Currently Learning
-> `NestJS Framework`
+> `Laravel Framework`
 ---
 #### Currently Studying 
 ---
