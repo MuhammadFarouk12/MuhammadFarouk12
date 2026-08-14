@@ -24,5 +24,8 @@
 #### Currently Working on 
 > Visit [my GitHub repos](https://github.com/MuhammadFarouk12?tab=repositories) and see the latest commits . . .  
 ---
+#### Telegram
+> To Read My Tech Articles Visit [sudoer on Telegram](t.me/superuserdoer)
+---
 > See You Next Push . . .
 ---
