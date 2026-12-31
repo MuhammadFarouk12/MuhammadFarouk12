@@ -13,7 +13,7 @@
 > VIM is the best text editor
 ---
 #### Currently Learning
-> `Laravel Framework`
+> `Java & Spring Boot`
 ---
 #### Currently Studying 
 ---
